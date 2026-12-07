@@ -34,6 +34,32 @@ I assumed there was a buildup of dust inside the lens mechanism.
     ![pcb board](images/07.jpg)
     7. carefully detach the flex cables with tweezers. We are only working on the lense so we just detach the 2 that connect the lense and 1 which is in the way
     ![flex cables](<images/59.jpeg>)
+    8. remove the strip of tape and detach the back panel.
+    ![back plate](<images/11.jpg>)
+    9. Detach the lens unit from the body. Remove all of the screws, one is under the flex cable. Remove the image sensor shield and put it somewhere safe be careful not to cratch it.
+    ![lens unit back](<images/15.jpg>)
+    ![lens unit front](<images/18.jpg>)
+    10. Mark the positions of rings. (use this image as a reference for reassembly later on)
+    ![image sensor shield](<images/33.jpg>)
+    11. On the side carefully pull out the flex cable with tweezers so it detaches from the plastic.
+    ![image sensor shield](<images/37.jpg>)
+    12. There are 4 rings
+        1. outer ring or fixed barrel
+        2. drive gear ring, the ring with teeth
+        3. Straight guide ring
+        4. Cam ring cam barrel: the rotating ring just inside the gear ring.
+        5. the innermost
+
+    ![image sensor shield](<images/60.jpeg>)
+
+
+     
+    
+
+
+
+
+    
 
 
 
