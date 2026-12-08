@@ -81,7 +81,7 @@ I assumed there was a buildup of dust inside the lens mechanism.
     R-16. First make sure the inner assembly is in the right position.
     Next the lower (inner) housing ring has to go on the gear ring in exactly the position it came out while disassembling. You will know its right if when you retract the rings completely the "curtains" on the front lense will close. Once youre able to do that retract it back untill the lower (inner housing) is on the edge of its path then attach the upper (outer) housing ring on the gear ring by rotating it back and forth until it falls in. 
 
-        After its connected check wether the inner assembly is in its right position relative to the gears (refer to picture in point 10).If its not detach everything, take out the inner assembly and rotate it by one guide path. you can repear this untill the position is right.
+    After its connected check wether the inner assembly is in its right position relative to the gears (refer to picture in point 10).If its not detach everything, take out the inner assembly and rotate it by one guide path. you can repear this untill the position is right.
     
 
     R-13. Thread the flex cable through the slot and push the lens assembly into the fixed outer ring. The fixed ring has 3 designated slots and the assembly should fall right in when pushed in those slots. If it doesn't you have assembled the rings in wrong positions redo the assembly.
