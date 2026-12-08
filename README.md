@@ -6,7 +6,7 @@ A collection of DIY camera repair logs: disassembly photos, fixes, tips and tric
 
 | Camera | Problem | Fix | Details |
 |---|---|---|---|
-| SAMSUNG-WB200F | Broken plastic lens barrel ring | Repaired the ring with glue | [Read more](cameras/SAMSUNG-WB200F/README.md) |
+| SAMSUNG-WB200F | Broken plastic lens barrel ring | Repaired the ring with glue | // |
 | SONY-DSC-W120 | Lens problem | Disassembled and cleaned the lens mechanism | [Read more](cameras/SONY-DSC-W120/README.md) |
 
 ## Safety notes
